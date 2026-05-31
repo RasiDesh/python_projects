@@ -12,6 +12,7 @@ file_name = input("Enter file name to save : ")
 print("Recording...")
 
 # Collect all text from PDF
+lang = "en"
 full_text = ""
 for num in range(pages):
     page = pdfreader.pages[num]
