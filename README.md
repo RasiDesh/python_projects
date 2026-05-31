@@ -6,4 +6,5 @@ The file mat.py.py gives output as basic graph and file textblob.py.py gives sco
 
 Second project : Audiobook maker
 
-In this project, I have used pyttsx3, PyPDF2, os and tkinter.filedialog (specifically askopenfilename) libraries.  
+In this project, I have used pyttsx3, PyPDF2, os and tkinter.filedialog (specifically askopenfilename) libraries.
+The file pdf-to-audio.py takes the selected pdf as input from user then converts the text into speech, records and save the audio file using .wav extension. The file pdf-to-audio2.py is another version where I have used pdfplumber library and we have to specify the name of the pdf file and records using .mp3 extension.  
