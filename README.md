@@ -8,3 +8,7 @@ Second project : Audiobook maker
 
 In this project, I have used pyttsx3, PyPDF2, os and tkinter.filedialog (specifically askopenfilename) libraries.
 The file pdf-to-audio.py takes the selected pdf as input from user then converts the text into speech, records and save the audio file using .wav extension. The file pdf-to-audio2.py is another version where I have used pdfplumber library and we have to specify the name of the pdf file and records using .mp3 extension.  
+
+Third project : Text to speech 
+
+In this project, I have used GTTS library. The file text to speech displays available languages and respective language codes. The program takes text input in the selected language and converts it into audio mp3 file. 
