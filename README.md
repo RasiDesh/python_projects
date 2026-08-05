@@ -11,4 +11,8 @@ The file pdf-to-audio.py takes the selected pdf as input from user then converts
 
 Third project : Text to speech 
 
-In this project, I have used GTTS library. The file text to speech displays available languages and respective language codes. The program takes text input in the selected language and converts it into audio mp3 file. 
+In this project, I have used GTTS library. The file text to speech displays available languages and respective language codes. The program takes text input in the selected language and converts it into audio mp3 file.
+
+Fourth project : Calculator
+
+In this project, a function block is provided for each arithmetic operation like addition, subtraction, etc. A menu is provided to execute specific operation for the user.
